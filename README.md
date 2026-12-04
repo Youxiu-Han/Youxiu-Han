@@ -11,25 +11,25 @@ My research focuses on open-set semi-supervised learning. I study how models can
 
 ## Research Interests
 
-- Open-set learning and out-of-distribution detection
-- Out-of-distribution detection
-- Multimodal concept learning
+![Open-set learning](https://img.shields.io/badge/Open--set_learning-0969DA?style=flat-square)
+![Out-of-distribution detection](https://img.shields.io/badge/Out--of--distribution_detection-0F766E?style=flat-square)
+![Multimodal concept learning](https://img.shields.io/badge/Multimodal_concept_learning-7C3AED?style=flat-square)
 
 ## Publications
 
-### Memory-Driven Contrastive Embedding Enhancement for Fine-Grained Open-Set Semi-Supervised Learning
+### [Memory-Driven Contrastive Embedding Enhancement for Fine-Grained Open-Set Semi-Supervised Learning](https://openreview.net/forum?id=L77YwOI7fI)
 
 **Yinan Han**, Qing-Yuan Jiang  
-**NeurIPS 2026** · First author
+[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS_2026-7C3AED?style=flat-square)](https://neurips.cc/virtual/2026/loc/paris/poster/153470) · **First author**
 
 We enrich text representations with class-discriminative visual information and use cross-modal contrastive learning to improve the distinction between visually similar known and unknown categories in fine-grained open-set semi-supervised learning.
 
 [Conference page](https://neurips.cc/virtual/2026/loc/paris/poster/153470) · [OpenReview](https://openreview.net/forum?id=L77YwOI7fI) · [Code](https://github.com/Youxiu-Han/NIPS26)
 
-### PAF: Perturbation-Aware Filtering for Open-Set Semi-Supervised Learning
+### [PAF: Perturbation-Aware Filtering for Open-Set Semi-Supervised Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Han_PAF_Perturbation-Aware_Filtering_for_Open-Set_Semi-Supervised_Learning_CVPR_2026_paper.html)
 
 **Yinan Han**, Qing-Yuan Jiang  
-**CVPR 2026** · First author
+[![CVPR 2026](https://img.shields.io/badge/CVPR_2026-0969DA?style=flat-square)](https://openaccess.thecvf.com/content/CVPR2026/html/Han_PAF_Perturbation-Aware_Filtering_for_Open-Set_Semi-Supervised_Learning_CVPR_2026_paper.html) · **First author**
 
 We use differences in representation sensitivity to semantic-preserving perturbations to identify and filter out-of-distribution samples from unlabeled data, improving reliable learning in open-set environments.
 
