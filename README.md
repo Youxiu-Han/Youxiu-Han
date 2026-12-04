@@ -6,16 +6,14 @@ Master's student in Computer Science and Technology at Nanjing University of Sci
 
 I am a master's student at the School of Computer Science and Engineering, Nanjing University of Science and Technology (NJUST), supervised by [Qing-Yuan Jiang](https://jiangqy.github.io/). I expect to graduate in April 2027. Before joining NJUST, I studied Computer Science and Technology at Ningxia University.
 
-My research focuses on open-set semi-supervised learning and reliable visual recognition. I study how models can learn from limited labeled data and unlabeled data containing unknown categories. My recent work explores perturbation-aware out-of-distribution filtering and fine-grained vision-language representation learning.
+My research focuses on open-set semi-supervised learning. I study how models can learn from limited labeled data and unlabeled data containing unknown categories. My recent work explores perturbation-aware out-of-distribution filtering and fine-grained vision-language representation learning.
 
-I am interested in pursuing a PhD starting in 2027 and extending this work to multimodal foundation models, novel concept discovery, compositional generalization, and continual learning.
 
 ## Research Interests
 
-- Open-set semi-supervised learning and out-of-distribution detection
-- Fine-grained recognition and vision-language representation learning
-- Reliable multimodal learning and generalization
-- Novel concept discovery and continual learning
+- Open-set learning and out-of-distribution detection
+- Out-of-distribution detection
+- Multimodal concept learning
 
 ## Publications
 
@@ -53,9 +51,6 @@ School of Information Engineering.
 **Open-Set Semi-Supervised Learning** · Master's research, NJUST  
 Developed methods for identifying unknown-class samples in unlabeled data and learning discriminative representations under limited supervision. This research led to first-author papers at CVPR 2026 and NeurIPS 2026.
 
-**Multimodal Learning under Imbalanced Distributions** · Research participant, NJUST  
-Participated in a National Natural Science Foundation of China project led by my supervisor on multimodal rebalancing under multidimensional imbalance, exploring the identification and filtering of unknown-class samples under distribution imbalance.
-
 **Video and Multimodal Understanding Challenges** · Team leader  
 Worked on temporal action localization, audio-visual temporal localization, and long-video question answering through international research challenges.
 
@@ -66,7 +61,6 @@ Worked on temporal action localization, audio-visual temporal localization, and 
 - **1st Place, Hour-Long Video Question Answering Challenge**, ICCV 2025 — Team leader.
 - **1st Place, Multimodal Remote Sensing Challenge**, ISPRS 2024.
 - **National Scholarship for Graduate Students**, NJUST.
-- **Outstanding Graduate Student**, NJUST.
 - **First-Class Academic Scholarship**, NJUST.
 
 ## Code
