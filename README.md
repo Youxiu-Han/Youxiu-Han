@@ -20,7 +20,7 @@ My research focuses on open-set semi-supervised learning. I study how models can
 ### Memory-Driven Contrastive Embedding Enhancement for Fine-Grained Open-Set Semi-Supervised Learning
 
 **Yinan Han**, Qing-Yuan Jiang  
-**NeurIPS 2026** · First author · Accepted
+**NeurIPS 2026** · First author
 
 We enrich text representations with class-discriminative visual information and use cross-modal contrastive learning to improve the distinction between visually similar known and unknown categories in fine-grained open-set semi-supervised learning.
 
